@@ -21,6 +21,7 @@ export const site = {
   xHandle: "@irvbuilds",
   xUrl: "https://x.com/irvbuilds",
   footerXLabel: "@irvbuilds on X",
+  skipLinkLabel: "Skip to content",
   /** Share image, served at /og.png (public/og.png), 1200x630. */
   ogImage: "/og.png",
 } as const;

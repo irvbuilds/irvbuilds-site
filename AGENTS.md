@@ -29,6 +29,9 @@ Planned home: https://irvbuilds.vercel.app (free Vercel subdomain). Separate fro
 - Files and folders: kebab-case. Components: PascalCase. Variables and functions: camelCase.
 - Project slugs: lowercase, no spaces (`neonstuntarena`, `airplayreceiver`).
 
+## Editing content
+See "How to edit" in `README.md` for where copy, media, colors and fonts live, and how publishing works.
+
 ## Workflow
 - Work in branches and open pull requests; CI must pass. Never force-push, never delete branches.
 - Don't create or link a Vercel project, deploy, or buy anything without the owner's OK.
