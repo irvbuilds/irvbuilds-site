@@ -8,7 +8,7 @@ export const site = {
   wordmark: "irvbuilds",
   /** Hero h1, confirmed by Irving Dec 16. */
   heroTitle: "Irv Builds",
-  heroLede: { text: "Learning with Grok Bot. Building with Grok Build", status: "DRAFT" },
+  heroLede: { text: "Learning with Grok Bot. Building with Grok Build.", status: "DRAFT" },
   projectsLabel: "Projects",
   /** Footer name and page title use Irving's first name only (approved). */
   footerName: "Irving",
