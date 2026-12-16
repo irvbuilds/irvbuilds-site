@@ -1,34 +1,156 @@
 /**
- * Project content for the home page.
- * Descriptions are placeholders: never invent project facts.
- * Real copy and media get dropped in here once approved.
- * NeonStuntArena's repo is private, so never add a repo link for it.
+ * Project content. Status tags follow the design spec:
+ * DRAFT = copy Bird or Irving can replace; PLACEHOLDER = slot waiting on Bird's asset.
+ * Never invent project facts. NeonStuntArena's repo is private: never add a repo link.
+ * NeonStuntArena uses Bird's real clip and screenshots (from the designer's retro/assets).
+ * AirPlayReceiver screenshots are the temporary mockups from the approved retro design.
  */
-export type ProjectMedia =
-  | { kind: "placeholder" }
-  | { kind: "image"; src: string; alt: string; width: number; height: number };
+export type Status = "DRAFT" | "PLACEHOLDER" | "FINAL";
+
+export type Media =
+  | { kind: "placeholder"; label: string; note?: string; ariaLabel: string }
+  | { kind: "image"; src: string; alt: string; width: number; height: number }
+  | { kind: "video"; src: string; poster: string; label: string; width: number; height: number };
+
+export type Shot = {
+  media: Media;
+  /** Small tag under the shot, e.g. "Mockup". */
+  tag?: string;
+};
 
 export type Project = {
   slug: string;
+  eyebrow: string;
   name: string;
-  /** Placeholder text until the real description is supplied. */
-  description: string;
-  media: ProjectMedia;
-  /** Optional public links. Leave empty unless approved. */
+  description: { text: string; status: Status };
+  orientation: "landscape" | "portrait";
+  demo: Media;
+  shots: readonly Shot[];
+  /** Omitted when the design has no caption (NeonStuntArena). */
+  shotsCaption?: { text: string; status: Status };
+  /** Optional public links. Never a repo link for NeonStuntArena. */
   links?: readonly { label: string; href: string }[];
 };
 
 export const projects: readonly Project[] = [
   {
     slug: "neonstuntarena",
+    eyebrow: "01 · Swift game",
     name: "NeonStuntArena",
-    description: "Description coming soon",
-    media: { kind: "placeholder" },
+    // Bird's description.md, word for word (three lines joined into one paragraph).
+    description: {
+      text: "Neon Stunt Arena is a macOS stunt-car game built in Swift, SwiftUI, and RealityKit. Its physics core is a pure Swift package tested with Swift Testing. Inspired by Roadster Stunt Arena.",
+      status: "FINAL",
+    },
+    orientation: "landscape",
+    demo: {
+      kind: "video",
+      src: "/neonstuntarena/clip-web.mp4",
+      poster: "/neonstuntarena/poster.webp",
+      label:
+        "Neon Stunt Arena gameplay: a white and gold low-poly car drives across a red neon grid arena with rings and ramps, lands a backflip, and a BACKFLIP score popup appears.",
+      width: 1280,
+      height: 768,
+    },
+    shots: [
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-1-hero.webp",
+          alt: "Neon Stunt Arena in a macOS window: a white and gold low-poly car parked on a red grid floor under a black sky, speed 0 MPH, with a checklist of challenges at the top left.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-2-air.webp",
+          alt: "The car flipped upside down in mid-air above a ramp, with red rings around the arena and an AIR 2.1s readout.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-3-overview.webp",
+          alt: "High overhead view of the whole arena: a red grid floor with grey ramps and red rings, and the small car near the right edge.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-4-boost.webp",
+          alt: "Rear view of the car with four glowing blue boost lights and a large rear wing, facing red rings and ramps.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-5-hud.webp",
+          alt: "A BACKFLIP popup showing AIRTIME 2.9s and +4,373 points, with the score at 4,373 and a x2 multiplier, and two challenges checked off.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+    ],
   },
   {
     slug: "airplayreceiver",
+    eyebrow: "02 · SwiftUI app",
     name: "AirPlayReceiver",
-    description: "Description coming soon",
-    media: { kind: "placeholder" },
+    description: {
+      text: "Turns an iPhone into an AirPlay speaker for a Mac over Wi‑Fi. Pick the iPhone as the sound output on the Mac, and the audio plays through the iPhone.",
+      status: "DRAFT",
+    },
+    orientation: "portrait",
+    demo: {
+      kind: "placeholder",
+      label: "Demo clip · 9:19 · coming from Bird",
+      note: "Placeholder",
+      ariaLabel: "Demo clip placeholder, portrait 9:19, coming from Bird",
+    },
+    // Temporary AirPlay mockups from the approved retro design. Bird's real screenshots replace them later.
+    shots: [
+      {
+        media: {
+          kind: "image",
+          src: "/mockups/03-playing-now-playing.png",
+          alt: "AirPlay Receiver playing: connected to a Mac, Now Playing shows the song title, artist, and progress.",
+          width: 804,
+          height: 1748,
+        },
+        tag: "Mockup",
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/mockups/01-waiting-for-sender.png",
+          alt: "AirPlay Receiver waiting for a sender: on Wi‑Fi, ready and visible to the Mac.",
+          width: 804,
+          height: 1748,
+        },
+        tag: "Mockup",
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/mockups/02-connected.png",
+          alt: "AirPlay Receiver connected to a Mac, with nothing playing yet.",
+          width: 804,
+          height: 1748,
+        },
+        tag: "Mockup",
+      },
+    ],
+    shotsCaption: {
+      text: "Mockups of the current build. Final screenshots coming from Bird.",
+      status: "PLACEHOLDER",
+    },
   },
 ];
