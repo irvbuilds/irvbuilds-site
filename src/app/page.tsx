@@ -54,7 +54,10 @@ export default function Home() {
                     {project.shots.map((shot, j) => (
                       <li className="shot" key={j}>
                         <div className="shot-media">
-                          <MediaSlot media={shot.media} />
+                          <MediaSlot
+                            media={shot.media}
+                            sizes={landscape ? "(max-width: 767px) 280px, 33vw" : "(max-width: 767px) 150px, 220px"}
+                          />
                         </div>
                         {shot.tag && <span className="tag">{shot.tag}</span>}
                       </li>

@@ -2,7 +2,8 @@
  * Project content. Status tags follow the design spec:
  * DRAFT = copy Bird or Irving can replace; PLACEHOLDER = slot waiting on Bird's asset.
  * Never invent project facts. NeonStuntArena's repo is private: never add a repo link.
- * Real clips and screenshots wait for Irving's sign-off; until then every media slot is a placeholder.
+ * Clips and NeonStuntArena screenshots stay placeholders until the assets are signed off.
+ * AirPlayReceiver screenshots are the temporary mockups from the approved retro design.
  */
 export type Status = "DRAFT" | "PLACEHOLDER" | "FINAL";
 
@@ -68,8 +69,42 @@ export const projects: readonly Project[] = [
       note: "Placeholder",
       ariaLabel: "Demo clip placeholder, portrait 9:19, coming from Bird",
     },
-    // The retro mockup shows temporary AirPlay mockups here; they stay placeholders until Irving signs off on assets.
-    shots: [1, 2, 3].map((n) => placeholderShot(n, "9:19 · from Bird", `Screenshot ${n} placeholder`)),
-    shotsCaption: { text: "Screenshots coming from Bird.", status: "PLACEHOLDER" },
+    // Temporary AirPlay mockups from the approved retro design. Bird's real screenshots replace them later.
+    shots: [
+      {
+        media: {
+          kind: "image",
+          src: "/mockups/03-playing-now-playing.png",
+          alt: "AirPlay Receiver playing: connected to a Mac, Now Playing shows the song title, artist, and progress.",
+          width: 804,
+          height: 1748,
+        },
+        tag: "Mockup",
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/mockups/01-waiting-for-sender.png",
+          alt: "AirPlay Receiver waiting for a sender: on Wi‑Fi, ready and visible to the Mac.",
+          width: 804,
+          height: 1748,
+        },
+        tag: "Mockup",
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/mockups/02-connected.png",
+          alt: "AirPlay Receiver connected to a Mac, with nothing playing yet.",
+          width: 804,
+          height: 1748,
+        },
+        tag: "Mockup",
+      },
+    ],
+    shotsCaption: {
+      text: "Mockups of the current build. Final screenshots coming from Bird.",
+      status: "PLACEHOLDER",
+    },
   },
 ];
