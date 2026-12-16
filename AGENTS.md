@@ -4,23 +4,26 @@ One-page "about me + projects" site for the handle **irvbuilds** (X: @irvbuilds)
 Planned home: https://irvbuilds.vercel.app (free Vercel subdomain). Separate from direct-stays.
 
 ## Stack
-- Next.js (App Router) with `src/`, TypeScript strict, Tailwind CSS, ESLint, npm.
+- Next.js (App Router) with `src/`, TypeScript strict, ESLint, npm. Styling is plain CSS in `src/app/globals.css` (Tailwind is installed but not used by the retro design).
 - Fully static. No database, no auth, no API routes, no secrets.
 - Node 22.
 
 ## Where things live
 - `src/app/page.tsx`: the single page (header/hero, Projects, footer).
-- `src/content/site.ts`: site name, URL, tagline, X link.
+- `src/content/site.ts`: site copy, meta, X link, and TODO slots for og.png and favicon.
+- `src/components/`: pixel icons, X link, media slot.
+- `src/fonts/`: self-hosted Press Start 2P and VT323 (woff2) with their OFL license files, loaded via `next/font/local`.
 - `src/content/projects.ts`: typed project list (NeonStuntArena, AirPlayReceiver). Put real copy and media here.
 - `next.config.ts`: security headers and CSP.
 - `.github/workflows/ci.yml`: CI.
 
 ## Content rules
-- **No personal info.** Never mention nursing, and never add a real name, location, family, email, or phone number. The public identity is "irvbuilds" / @irvbuilds only.
+- **No personal info.** Never mention nursing, and never add a surname, location, family, email, or phone number. The only personal name allowed is the approved first name "Irving" (page title and footer). The hero says "Irv Builds".
 - **Never invent project facts.** Until real copy is approved, keep placeholders like "Description coming soon".
 - NeonStuntArena's repo is private: never link to it.
 - Never commit secrets, tokens, or `.env` files.
-- Design is pending approval of the designer's build spec. Keep styling minimal until then.
+- Design: the retro pixel design is approved. Keep DRAFT copy marked `status: "DRAFT"` in the content files. Clips and screenshots stay placeholders until the owner signs off on the assets.
+- X links open in a new tab with `rel="noopener noreferrer"`.
 
 ## Naming
 - Files and folders: kebab-case. Components: PascalCase. Variables and functions: camelCase.
