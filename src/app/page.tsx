@@ -56,14 +56,16 @@ export default function Home() {
                         <div className="shot-media">
                           <MediaSlot
                             media={shot.media}
-                            sizes={landscape ? "(max-width: 767px) 280px, 33vw" : "(max-width: 767px) 150px, 220px"}
+                            sizes={landscape ? "(max-width: 767px) 272px, 33vw" : "(max-width: 767px) 150px, 220px"}
                           />
                         </div>
                         {shot.tag && <span className="tag">{shot.tag}</span>}
                       </li>
                     ))}
                   </ul>
+                  {project.shotsCaption && (
                   <p className="shots-caption">{project.shotsCaption.text}</p>
+                )}
                 </div>
 
                 {project.links?.map((link) => (

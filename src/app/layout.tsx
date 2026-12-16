@@ -28,8 +28,7 @@ export const metadata: Metadata = {
     url: "/",
     title: site.title.text,
     description: site.description.text,
-    // TODO(share image): add the 1200x630 og.png once designed (site.ogImage).
-    ...(site.ogImage ? { images: [{ url: site.ogImage, width: 1200, height: 630 }] } : {}),
+    images: [{ url: site.ogImage, width: 1200, height: 630, alt: site.heroTitle }],
   },
   twitter: {
     card: "summary_large_image",
@@ -37,6 +36,7 @@ export const metadata: Metadata = {
     creator: site.xHandle,
     title: site.title.text,
     description: site.description.text,
+    images: [site.ogImage],
   },
 };
 

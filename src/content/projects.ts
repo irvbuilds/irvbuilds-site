@@ -2,7 +2,7 @@
  * Project content. Status tags follow the design spec:
  * DRAFT = copy Bird or Irving can replace; PLACEHOLDER = slot waiting on Bird's asset.
  * Never invent project facts. NeonStuntArena's repo is private: never add a repo link.
- * Clips and NeonStuntArena screenshots stay placeholders until the assets are signed off.
+ * NeonStuntArena uses Bird's real clip and screenshots (from the designer's retro/assets).
  * AirPlayReceiver screenshots are the temporary mockups from the approved retro design.
  */
 export type Status = "DRAFT" | "PLACEHOLDER" | "FINAL";
@@ -10,7 +10,7 @@ export type Status = "DRAFT" | "PLACEHOLDER" | "FINAL";
 export type Media =
   | { kind: "placeholder"; label: string; note?: string; ariaLabel: string }
   | { kind: "image"; src: string; alt: string; width: number; height: number }
-  | { kind: "video"; src: string; poster: string; label: string };
+  | { kind: "video"; src: string; poster: string; label: string; width: number; height: number };
 
 export type Shot = {
   media: Media;
@@ -26,33 +26,79 @@ export type Project = {
   orientation: "landscape" | "portrait";
   demo: Media;
   shots: readonly Shot[];
-  shotsCaption: { text: string; status: Status };
+  /** Omitted when the design has no caption (NeonStuntArena). */
+  shotsCaption?: { text: string; status: Status };
   /** Optional public links. Never a repo link for NeonStuntArena. */
   links?: readonly { label: string; href: string }[];
 };
 
-const placeholderShot = (n: number, note: string, ariaLabel: string): Shot => ({
-  media: { kind: "placeholder", label: `Screenshot ${n}`, note, ariaLabel },
-});
-
 export const projects: readonly Project[] = [
   {
     slug: "neonstuntarena",
-    eyebrow: "01 · iOS game",
+    eyebrow: "01 · Swift game",
     name: "NeonStuntArena",
+    // Bird's description.md, word for word (three lines joined into one paragraph).
     description: {
-      text: "A stunt-driving game for iPhone. Drive through a neon arena, hit the ramps, and land flips and tricks to build your score.",
-      status: "DRAFT",
+      text: "Neon Stunt Arena is a macOS stunt-car game built in Swift, SwiftUI, and RealityKit. Its physics core is a pure Swift package tested with Swift Testing. Inspired by Roadster Stunt Arena.",
+      status: "FINAL",
     },
     orientation: "landscape",
     demo: {
-      kind: "placeholder",
-      label: "Demo clip · 19:9 landscape · coming from Bird",
-      note: "Placeholder",
-      ariaLabel: "Demo clip placeholder, landscape 19:9, coming from Bird",
+      kind: "video",
+      src: "/neonstuntarena/clip-web.mp4",
+      poster: "/neonstuntarena/poster.webp",
+      label:
+        "Neon Stunt Arena gameplay: a white and gold low-poly car drives across a red neon grid arena with rings and ramps, lands a backflip, and a BACKFLIP score popup appears.",
+      width: 1280,
+      height: 768,
     },
-    shots: [1, 2, 3].map((n) => placeholderShot(n, "19:9 · from Bird", `Screenshot ${n} placeholder`)),
-    shotsCaption: { text: "Screenshots coming from Bird.", status: "PLACEHOLDER" },
+    shots: [
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-1-hero.webp",
+          alt: "Neon Stunt Arena in a macOS window: a white and gold low-poly car parked on a red grid floor under a black sky, speed 0 MPH, with a checklist of challenges at the top left.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-2-air.webp",
+          alt: "The car flipped upside down in mid-air above a ramp, with red rings around the arena and an AIR 2.1s readout.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-3-overview.webp",
+          alt: "High overhead view of the whole arena: a red grid floor with grey ramps and red rings, and the small car near the right edge.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-4-boost.webp",
+          alt: "Rear view of the car with four glowing blue boost lights and a large rear wing, facing red rings and ramps.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/neonstuntarena/shot-5-hud.webp",
+          alt: "A BACKFLIP popup showing AIRTIME 2.9s and +4,373 points, with the score at 4,373 and a x2 multiplier, and two challenges checked off.",
+          width: 1600,
+          height: 1000,
+        },
+      },
+    ],
   },
   {
     slug: "airplayreceiver",

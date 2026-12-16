@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { PlayIcon } from "@/components/pixel-icons";
+import { DemoVideo } from "@/components/demo-video";
 import type { Media } from "@/content/projects";
 
 /** Renders a media slot. Anything missing falls back to the dashed placeholder, never a broken box. */
@@ -24,8 +25,15 @@ export function MediaSlot({
     />;
   }
   if (media.kind === "video") {
-    // TODO(video): add muted/loop/playsinline playback with poster and a reduced-motion pause once clips are approved.
-    return <video muted loop playsInline preload="none" poster={media.poster} aria-label={media.label} />;
+    return (
+      <DemoVideo
+        src={media.src}
+        poster={media.poster}
+        label={media.label}
+        width={media.width}
+        height={media.height}
+      />
+    );
   }
   return (
     <div className="slot" role="img" aria-label={media.ariaLabel}>

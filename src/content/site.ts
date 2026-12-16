@@ -21,14 +21,6 @@ export const site = {
   xHandle: "@irvbuilds",
   xUrl: "https://x.com/irvbuilds",
   footerXLabel: "@irvbuilds on X",
-  /**
-   * TODO(share image): og.png (1200x630) is not designed yet. Add public/og.png
-   * and set this to "/og.png" once it exists. Left unset so crawlers never hit a missing file.
-   */
-  ogImage: null as string | null,
-  /**
-   * TODO(favicon): not designed yet. The create-next-app default favicon was removed.
-   * Add src/app/icon.png (or favicon.ico) once the design exists.
-   */
-  favicon: null as string | null,
+  /** Share image, served at /og.png (public/og.png), 1200x630. */
+  ogImage: "/og.png",
 } as const;
