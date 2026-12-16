@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* Minimal placeholder styling only. The real design comes after the approved spec. */
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+main,
+header,
+footer {
+  max-width: 64rem;
+  margin-inline: auto;
+  padding: 1.5rem 1rem;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+
+a {
+  text-decoration: underline;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  position: static;
+  left: 1rem;
+  top: 0.25rem;
+  z-index: 10;
+  padding: 0.25rem 0.5rem;
+  background: Canvas;
+  color: CanvasText;
+}
+
+.projects {
+  display: grid;
+  gap: 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 48rem) {
+  .projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.media-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  border: 1px dashed currentColor;
+}
