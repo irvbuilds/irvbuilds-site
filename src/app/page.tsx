@@ -1,4 +1,5 @@
-import Image from "next/image";
+import { MediaSlot } from "@/components/media-slot";
+import { XLink } from "@/components/x-link";
 import { projects } from "@/content/projects";
 import { site } from "@/content/site";
 
@@ -6,60 +7,85 @@ export default function Home() {
   return (
     <>
       <a className="skip-link" href="#main">
-        Skip to content
+        {site.skipLinkLabel}
       </a>
-      <header>
-        <h1>{site.name}</h1>
-        <p>{site.tagline}</p>
-        <p>{site.aboutPlaceholder}</p>
+
+      <header className="topbar">
+        <div className="wrap">
+          <a className="brand" href="#top">
+            {site.wordmark}
+          </a>
+          <XLink label={site.xHandle} />
+        </div>
       </header>
 
-      <main id="main">
-        <section aria-labelledby="projects-heading">
-          <h2 id="projects-heading">Projects</h2>
-          <ul className="projects">
-            {projects.map((project) => (
-              <li key={project.slug}>
-                <article aria-labelledby={`project-${project.slug}`}>
-                  {project.media.kind === "image" ? (
-                    <Image
-                      src={project.media.src}
-                      alt={project.media.alt}
-                      width={project.media.width}
-                      height={project.media.height}
-                    />
-                  ) : (
-                    <div
-                      className="media-placeholder"
-                      role="img"
-                      aria-label={`${project.name} media placeholder`}
-                    >
-                      Media coming soon
+      <main id="top">
+        <section className="hero wrap" aria-labelledby="hero-name">
+          <h1 id="hero-name">{site.heroTitle}</h1>
+          <p className="lede">{site.heroLede.text}</p>
+        </section>
+
+        <section className="wrap" id="main" aria-labelledby="projects-title">
+          <h2 className="projects-title" id="projects-title">
+            {site.projectsLabel}
+          </h2>
+
+          {projects.map((project, i) => {
+            const landscape = project.orientation === "landscape";
+            const titleId = `p${i + 1}-title`;
+            return (
+              <article className="project" aria-labelledby={titleId} key={project.slug}>
+                <div className="project-intro">
+                  <p className="eyebrow">{project.eyebrow}</p>
+                  <h3 id={titleId}>{project.name}</h3>
+                  <p className="project-desc">{project.description.text}</p>
+                </div>
+
+                <div className={landscape ? "stage landscape" : "stage"}>
+                  <div className={landscape ? "phone-landscape" : "phone"}>
+                    <div className="phone-screen">
+                      <MediaSlot media={project.demo} play />
                     </div>
-                  )}
-                  <h3 id={`project-${project.slug}`}>{project.name}</h3>
-                  <p>{project.description}</p>
-                  {project.links?.map((link) => (
-                    <p key={link.href}>
-                      <a href={link.href} rel="noopener noreferrer">
-                        {link.label}
-                      </a>
-                    </p>
-                  ))}
-                </article>
-              </li>
-            ))}
-          </ul>
+                  </div>
+                </div>
+
+                <div className={landscape ? "shots shots-landscape" : "shots shots-portrait"}>
+                  <ul className="shots-row">
+                    {project.shots.map((shot, j) => (
+                      <li className="shot" key={j}>
+                        <div className="shot-media">
+                          <MediaSlot
+                            media={shot.media}
+                            sizes={landscape ? "(max-width: 767px) 272px, 33vw" : "(max-width: 767px) 150px, 220px"}
+                          />
+                        </div>
+                        {shot.tag && <span className="tag">{shot.tag}</span>}
+                      </li>
+                    ))}
+                  </ul>
+                  {project.shotsCaption && (
+                  <p className="shots-caption">{project.shotsCaption.text}</p>
+                )}
+                </div>
+
+                {project.links?.map((link) => (
+                  <p key={link.href}>
+                    <a href={link.href} rel="noopener noreferrer">
+                      {link.label}
+                    </a>
+                  </p>
+                ))}
+              </article>
+            );
+          })}
         </section>
       </main>
 
-      <footer>
-        <p>
-          Find me on X:{" "}
-          <a href={site.xUrl} rel="me noopener noreferrer">
-            {site.xHandle}
-          </a>
-        </p>
+      <footer className="footer">
+        <div className="wrap">
+          <span className="name">{site.footerName}</span>
+          <XLink label={site.footerXLabel} />
+        </div>
       </footer>
     </>
   );
