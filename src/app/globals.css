@@ -124,7 +124,10 @@ body::after{
 /* Footer */
 .footer{border-top:var(--border) solid var(--px-panel);padding-top:32px;padding-bottom:48px}
 .footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.footer .name{font-family:var(--font-pixel);font-size:10px;line-height:16px;color:var(--px-muted)}
+.footer-link{display:inline-flex;align-items:center;min-height:44px;font-size:22px;line-height:24px;color:var(--px-muted);text-decoration:none;white-space:nowrap}
+.footer-link:hover{color:var(--px-accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+/* Keep both footer links on one line on phones */
+@media (max-width:479px){.footer-link,.footer .xlink{font-size:16px;white-space:nowrap}}
 
 @media (max-width:767px){
   .phone-landscape .slot{gap:6px;padding:10px;outline-offset:-8px}

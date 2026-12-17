@@ -90,7 +90,14 @@ export default function Home() {
 
       <footer className="footer">
         <div className="wrap">
-          <span className="name">{site.footerName}</span>
+          <a
+            className="footer-link"
+            href={site.footerGithub.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {site.footerGithub.label}
+          </a>
           <XLink label={site.footerXLabel} />
         </div>
       </footer>
