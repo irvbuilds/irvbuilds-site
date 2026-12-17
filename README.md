@@ -33,6 +33,7 @@ Most changes only need the content files. After editing, run `npm run dev` to ch
 
 ### Where the copy lives
 - `src/content/site.ts`: wordmark, hero title and one-liner, "Projects" label, footer name, X handle and link, page title and meta description, share image path, skip-link text.
+- Referral link: the top-left "Try Grok Bot" button's link is `headerCta.href` in `src/content/site.ts`; swap it for the real referral link there.
 - `src/content/projects.ts`: the list of projects, in page order. Each project has `slug`, `eyebrow`, `name`, `description`, `orientation` (`landscape` or `portrait`), `demo` (clip), `shots` (screenshots) and an optional `shotsCaption`.
 - Copy marked `status: "DRAFT"` can be replaced. Keep the status field up to date.
 

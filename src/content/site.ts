@@ -5,7 +5,12 @@
 export const site = {
   name: "irvbuilds",
   url: "https://irvbuilds.vercel.app",
-  wordmark: "irvbuilds",
+  /** Top-left call to action, replacing the old "irvbuilds" wordmark. */
+  headerCta: {
+    label: "Try Grok Bot",
+    // Placeholder link. Irving can swap href for his referral link later.
+    href: "https://grok.com",
+  },
   /** Hero h1, confirmed by Irving Dec 16. */
   heroTitle: "Irv Builds",
   heroLede: { text: "Learning with Grok Bot. Building with Grok Build.", status: "DRAFT" },

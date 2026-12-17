@@ -1,4 +1,5 @@
 import { MediaSlot } from "@/components/media-slot";
+import { BotIcon } from "@/components/pixel-icons";
 import { XLink } from "@/components/x-link";
 import { projects } from "@/content/projects";
 import { site } from "@/content/site";
@@ -12,8 +13,14 @@ export default function Home() {
 
       <header className="topbar">
         <div className="wrap">
-          <a className="brand" href="#top">
-            {site.wordmark}
+          <a
+            className="brand cta"
+            href={site.headerCta.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>{site.headerCta.label}</span>
+            <BotIcon />
           </a>
           <XLink label={site.xHandle} />
         </div>

@@ -20,3 +20,10 @@ export function XIcon() {
 export function PlayIcon() {
   return <PixelSvg rows={PLAY_ROWS} />;
 }
+
+/** Pixel robot: antenna, head with two eyes, body and arms. */
+const BOT_ROWS = ["...#...", ".#####.", ".#.#.#.", ".#####.", "#######", ".#####.", ".#...#."];
+
+export function BotIcon() {
+  return <PixelSvg rows={BOT_ROWS} />;
+}
