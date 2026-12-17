@@ -162,11 +162,12 @@ export const projects: readonly Project[] = [
       status: "FINAL",
     },
     orientation: "portrait",
-    // No demo clip yet, so the phone frame shows the boost screenshot.
     demo: {
-      kind: "image",
-      src: "/thrustrun/shot-1.webp",
-      alt: "ThrustRun gameplay: the white roadster boosts down the three-lane track with four cold-gas vapor plumes behind it, speed 376 km/h, with magenta gates ahead.",
+      kind: "video",
+      src: "/thrustrun/clip-web.mp4",
+      poster: "/thrustrun/poster.webp",
+      label:
+        "ThrustRun gameplay: the white roadster drives down the three-lane track through magenta gates, dashes between lanes, boosts with cold-gas vapor plumes, and backflips over low barriers.",
       width: 1206,
       height: 2622,
     },
