@@ -1,6 +1,6 @@
 # irvbuilds
 
-One-page intro site for **irvbuilds** (X: [@irvbuilds](https://x.com/irvbuilds)), featuring NeonStuntArena, AirPlayReceiver, and ThrustRun. Retro pixel design.
+One-page intro site for **irvbuilds** (X: [@irvbuilds](https://x.com/irvbuilds)), featuring ThrustRun, NeonStuntArena, and AirPlayReceiver. Retro pixel design.
 
 Live at https://irvbuilds.vercel.app.
 
