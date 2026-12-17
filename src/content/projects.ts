@@ -34,8 +34,75 @@ export type Project = {
 
 export const projects: readonly Project[] = [
   {
+    slug: "thrustrun",
+    eyebrow: "01 · iOS game",
+    name: "ThrustRun",
+    description: {
+      text: "ThrustRun is an iOS hyperspeed 3D runner built in Swift, SwiftUI, and RealityKit by Irv Builds. Drive a custom roadster down a three-lane track: swipe left or right for sideways thruster dashes, swipe up to backflip over low barriers, hold the bottom of the screen to fire four cold-gas rear boost jets, and fly through rings to add time and refill your thruster meter.",
+      status: "FINAL",
+    },
+    orientation: "portrait",
+    demo: {
+      kind: "video",
+      src: "/thrustrun/clip-web.mp4",
+      poster: "/thrustrun/poster.webp",
+      label:
+        "ThrustRun gameplay: the white roadster drives down the three-lane track through magenta gates, dashes between lanes, boosts with cold-gas vapor plumes, and backflips over low barriers.",
+      width: 1206,
+      height: 2622,
+    },
+    shots: [
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-1.webp",
+          alt: "ThrustRun gameplay: the white roadster boosts down the three-lane track with four cold-gas vapor plumes behind it, speed 376 km/h, with magenta gates ahead.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-2.webp",
+          alt: "The roadster from behind with four vapor plumes from its rear boost nozzles, approaching a large magenta gate, speed 271 km/h.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-3.webp",
+          alt: "The roadster upside down in mid-air during a backflip above the track, with low barriers marked on the lanes.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-4.webp",
+          alt: "ThrustRun start screen: the title, the controls list (swipe to dash, swipe up to flip, hold to boost, rings, crashes), and a blue Start button above the roadster.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-5.webp",
+          alt: "The roadster driving toward magenta gates with the thruster meter partly filled at 45, time 65.0 and distance 1,364 m.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+    ],
+    links: [{ label: "View ThrustRun on GitHub", href: "https://github.com/irvbuilds/ThrustRun" }],
+  },
+  {
     slug: "neonstuntarena",
-    eyebrow: "01 · Swift game",
+    eyebrow: "02 · Swift game",
     name: "NeonStuntArena",
     // Final description.
     description: {
@@ -102,7 +169,7 @@ export const projects: readonly Project[] = [
   },
   {
     slug: "airplayreceiver",
-    eyebrow: "02 · SwiftUI app",
+    eyebrow: "03 · SwiftUI app",
     name: "AirPlayReceiver",
     description: {
       text: "Turns an iPhone into an AirPlay speaker for a Mac over Wi‑Fi. Pick the iPhone as the sound output on the Mac, and the audio plays through the iPhone.",
@@ -152,72 +219,5 @@ export const projects: readonly Project[] = [
       text: "Mockup preview. Real screenshots coming soon.",
       status: "PLACEHOLDER",
     },
-  },
-  {
-    slug: "thrustrun",
-    eyebrow: "03 · iOS game",
-    name: "ThrustRun",
-    description: {
-      text: "ThrustRun is an iOS hyperspeed 3D runner built in Swift, SwiftUI, and RealityKit by Irv Builds. Drive a custom roadster down a three-lane track: swipe left or right for sideways thruster dashes, swipe up to backflip over low barriers, hold the bottom of the screen to fire four cold-gas rear boost jets, and fly through rings to add time and refill your thruster meter.",
-      status: "FINAL",
-    },
-    orientation: "portrait",
-    demo: {
-      kind: "video",
-      src: "/thrustrun/clip-web.mp4",
-      poster: "/thrustrun/poster.webp",
-      label:
-        "ThrustRun gameplay: the white roadster drives down the three-lane track through magenta gates, dashes between lanes, boosts with cold-gas vapor plumes, and backflips over low barriers.",
-      width: 1206,
-      height: 2622,
-    },
-    shots: [
-      {
-        media: {
-          kind: "image",
-          src: "/thrustrun/shot-1.webp",
-          alt: "ThrustRun gameplay: the white roadster boosts down the three-lane track with four cold-gas vapor plumes behind it, speed 376 km/h, with magenta gates ahead.",
-          width: 1206,
-          height: 2622,
-        },
-      },
-      {
-        media: {
-          kind: "image",
-          src: "/thrustrun/shot-2.webp",
-          alt: "The roadster from behind with four vapor plumes from its rear boost nozzles, approaching a large magenta gate, speed 271 km/h.",
-          width: 1206,
-          height: 2622,
-        },
-      },
-      {
-        media: {
-          kind: "image",
-          src: "/thrustrun/shot-3.webp",
-          alt: "The roadster upside down in mid-air during a backflip above the track, with low barriers marked on the lanes.",
-          width: 1206,
-          height: 2622,
-        },
-      },
-      {
-        media: {
-          kind: "image",
-          src: "/thrustrun/shot-4.webp",
-          alt: "ThrustRun start screen: the title, the controls list (swipe to dash, swipe up to flip, hold to boost, rings, crashes), and a blue Start button above the roadster.",
-          width: 1206,
-          height: 2622,
-        },
-      },
-      {
-        media: {
-          kind: "image",
-          src: "/thrustrun/shot-5.webp",
-          alt: "The roadster driving toward magenta gates with the thruster meter partly filled at 45, time 65.0 and distance 1,364 m.",
-          width: 1206,
-          height: 2622,
-        },
-      },
-    ],
-    links: [{ label: "View ThrustRun on GitHub", href: "https://github.com/irvbuilds/ThrustRun" }],
   },
 ];
