@@ -18,7 +18,7 @@ export const site = {
   /** Footer name and page title. */
   footerName: "Irving",
   /** DRAFT meta copy. */
-  title: { text: "Irving · Indie Apple and AI builder", status: "DRAFT" },
+  title: { text: "Irv Builds - Noob Developer", status: "DRAFT" },
   description: {
     text: "Irving is an indie Apple and AI builder who builds with Grok. Projects: NeonStuntArena and AirPlayReceiver.",
     status: "DRAFT",
