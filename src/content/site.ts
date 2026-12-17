@@ -15,10 +15,10 @@ export const site = {
   heroTitle: "Irv Builds",
   heroLede: { text: "Learning with Grok Bot. Building with Grok Build.", status: "DRAFT" },
   projectsLabel: "Projects",
-  /** Footer name and page title. */
-  footerName: "Irving",
+  /** Bottom-left footer link to the GitHub profile. */
+  footerGithub: { label: "@irvbuilds on GitHub", href: "https://github.com/irvbuilds" },
   /** DRAFT meta copy. */
-  title: { text: "Irving · Indie Apple and AI builder", status: "DRAFT" },
+  title: { text: "Irv Builds - Noob Developer", status: "DRAFT" },
   description: {
     text: "Irving is an indie Apple and AI builder who builds with Grok. Projects: NeonStuntArena and AirPlayReceiver.",
     status: "DRAFT",
