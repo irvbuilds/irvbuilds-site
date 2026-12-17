@@ -102,7 +102,7 @@ export const projects: readonly Project[] = [
   },
   {
     slug: "neonstuntarena",
-    eyebrow: "02 · iOS game",
+    eyebrow: "02 · Swift game",
     name: "NeonStuntArena",
     // Final description.
     description: {
