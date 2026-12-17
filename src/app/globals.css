@@ -111,6 +111,10 @@ body::after{
 .shots-landscape .shot-media{aspect-ratio:16/10}
 .shots-landscape .shot{width:272px}
 .shots-caption{margin:16px 0 0;font-size:22px;line-height:24px;color:var(--px-muted)}
+/* Project links (e.g. public repo) */
+.project-links{margin:24px 0 0;display:flex;justify-content:center}
+.project-links a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:var(--border) solid var(--px-ink);font-family:var(--font-pixel);font-size:10px;line-height:16px;color:var(--px-ink);text-decoration:none;text-align:center}
+.project-links a:hover{border-color:var(--px-accent);color:var(--px-accent)}
 
 /* Mobile strip */
 @media (max-width:767px){
@@ -163,6 +167,8 @@ body::after{
   .shots-row{justify-content:center;gap:24px}
   .shots-caption{text-align:center}
   .shots-portrait .shot{width:200px}
+  /* Five portrait shots: wrap instead of overflowing on narrower tablets */
+  .shots-portrait .shots-row{flex-wrap:wrap}
   .shots-landscape .shots-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}
   .shots-landscape .shot{width:auto;grid-column:span 2}
   .shots-landscape .shot:nth-child(4){grid-column:2/span 2}
@@ -177,6 +183,12 @@ body::after{
   .project h3{font-size:32px;line-height:44px}
   .phone{width:344px}
   .shots-portrait .shot{width:220px}
+}
+
+/* Wide desktop: all five portrait shots fit on one row */
+@media (min-width:1280px){
+  .shots-portrait .shots-row{flex-wrap:nowrap}
+  .shots-portrait .shot{width:200px}
 }
 
 @media (prefers-reduced-motion: reduce){

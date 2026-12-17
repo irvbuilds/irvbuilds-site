@@ -75,13 +75,20 @@ export default function Home() {
                 )}
                 </div>
 
-                {project.links?.map((link) => (
-                  <p key={link.href}>
-                    <a href={link.href} rel="noopener noreferrer">
-                      {link.label}
-                    </a>
+                {project.links && (
+                  <p className="project-links">
+                    {project.links.map((link) => (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {link.label}
+                      </a>
+                    ))}
                   </p>
-                ))}
+                )}
               </article>
             );
           })}

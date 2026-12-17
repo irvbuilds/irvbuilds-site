@@ -153,4 +153,70 @@ export const projects: readonly Project[] = [
       status: "PLACEHOLDER",
     },
   },
+  {
+    slug: "thrustrun",
+    eyebrow: "03 · iOS game",
+    name: "ThrustRun",
+    description: {
+      text: "ThrustRun is an iOS hyperspeed 3D runner built in Swift, SwiftUI, and RealityKit by Irv Builds. Drive a custom roadster down a three-lane track: swipe left or right for sideways thruster dashes, swipe up to backflip over low barriers, hold the bottom of the screen to fire four cold-gas rear boost jets, and fly through rings to add time and refill your thruster meter.",
+      status: "FINAL",
+    },
+    orientation: "portrait",
+    // No demo clip yet, so the phone frame shows the boost screenshot.
+    demo: {
+      kind: "image",
+      src: "/thrustrun/shot-1.webp",
+      alt: "ThrustRun gameplay: the white roadster boosts down the three-lane track with four cold-gas vapor plumes behind it, speed 376 km/h, with magenta gates ahead.",
+      width: 1206,
+      height: 2622,
+    },
+    shots: [
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-1.webp",
+          alt: "ThrustRun gameplay: the white roadster boosts down the three-lane track with four cold-gas vapor plumes behind it, speed 376 km/h, with magenta gates ahead.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-2.webp",
+          alt: "The roadster from behind with four vapor plumes from its rear boost nozzles, approaching a large magenta gate, speed 271 km/h.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-3.webp",
+          alt: "The roadster upside down in mid-air during a backflip above the track, with low barriers marked on the lanes.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-4.webp",
+          alt: "ThrustRun start screen: the title, the controls list (swipe to dash, swipe up to flip, hold to boost, rings, crashes), and a blue Start button above the roadster.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-5.webp",
+          alt: "The roadster driving toward magenta gates with the thruster meter partly filled at 45, time 65.0 and distance 1,364 m.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+    ],
+    links: [{ label: "View ThrustRun on GitHub", href: "https://github.com/irvbuilds/ThrustRun" }],
+  },
 ];

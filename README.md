@@ -1,6 +1,6 @@
 # irvbuilds
 
-One-page intro site for **irvbuilds** (X: [@irvbuilds](https://x.com/irvbuilds)), featuring NeonStuntArena and AirPlayReceiver. Retro pixel design.
+One-page intro site for **irvbuilds** (X: [@irvbuilds](https://x.com/irvbuilds)), featuring NeonStuntArena, AirPlayReceiver, and ThrustRun. Retro pixel design.
 
 Live at https://irvbuilds.vercel.app.
 
@@ -45,13 +45,14 @@ Put files in `public/` and refer to them by path without `public` (for example `
 | NeonStuntArena clip | `public/neonstuntarena/clip-web.mp4` + `poster.webp` | 1280x768, 6.7 MB, H.264 MP4, no audio | 2560/1534 (landscape screen) |
 | NeonStuntArena screenshots (5) | `public/neonstuntarena/shot-*.webp` | 1600x1000 | 16:10 |
 | AirPlayReceiver screenshots (3 mockups) | `public/mockups/*.png` | 804x1748 | 402/874 |
+| ThrustRun screenshots (5) | `public/thrustrun/shot-*.webp` | 1206x2622 | 402/874 (portrait) |
 | Share image | `public/og.png` | 1200x630 | ~1.9:1 |
 | Icons | `src/app/favicon.ico`, `src/app/icon.svg`, `src/app/apple-icon.png` | 16/32, scalable, 180x180 | square |
 
 - **Screenshot:** add `{ kind: "image", src, alt, width, height }` to the project's `shots`. Use the file's real pixel width and height. Landscape projects show a swipe strip on phones and a 3-per-row grid from 768px; portrait projects show a strip on phones and a centered row from 768px.
 - **Clip:** use `{ kind: "video", src, poster, label, width, height }`. Export MP4 (H.264), muted, ideally a few MB, and a poster image with the same aspect ratio. If the clip's shape changes, update the screen aspect ratio in `src/app/globals.css` (`.phone-landscape .phone-screen` or `.phone-screen`).
 - **Placeholder:** use `{ kind: "placeholder", label, note, ariaLabel }` until the real file exists.
-- **Add a project:** add another object to `projects` in `src/content/projects.ts`. The layout is built for two projects; a third works but check the screenshots. **Swap:** replace its fields or reorder the list.
+- **Add a project:** add another object to `projects` in `src/content/projects.ts`. Check the screenshots after adding one. **Swap:** replace its fields or reorder the list.
 - **Remove the AirPlayReceiver mockups:** replace the three `shots` and update `shotsCaption`.
 
 ### Colors and fonts
