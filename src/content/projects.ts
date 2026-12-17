@@ -1,9 +1,9 @@
 /**
  * Project content. Status tags follow the design spec:
- * DRAFT = copy Bird or Irving can replace; PLACEHOLDER = slot waiting on Bird's asset.
+ * DRAFT = copy that can still change; PLACEHOLDER = slot waiting on a final asset.
  * Never invent project facts. NeonStuntArena's repo is private: never add a repo link.
- * NeonStuntArena uses Bird's real clip and screenshots (from the designer's retro/assets).
- * AirPlayReceiver screenshots are the temporary mockups from the approved retro design.
+ * NeonStuntArena uses its real clip and screenshots.
+ * AirPlayReceiver screenshots are temporary mockups.
  */
 export type Status = "DRAFT" | "PLACEHOLDER" | "FINAL";
 
@@ -37,7 +37,7 @@ export const projects: readonly Project[] = [
     slug: "neonstuntarena",
     eyebrow: "01 · Swift game",
     name: "NeonStuntArena",
-    // Bird's description.md, word for word (three lines joined into one paragraph).
+    // Final description.
     description: {
       text: "Neon Stunt Arena is a macOS stunt-car game built in Swift, SwiftUI, and RealityKit. Its physics core is a pure Swift package tested with Swift Testing. Inspired by Roadster Stunt Arena.",
       status: "FINAL",
@@ -111,11 +111,11 @@ export const projects: readonly Project[] = [
     orientation: "portrait",
     demo: {
       kind: "placeholder",
-      label: "Demo clip · 9:19 · coming from Bird",
+      label: "Demo clip · 9:19 · coming soon",
       note: "Placeholder",
-      ariaLabel: "Demo clip placeholder, portrait 9:19, coming from Bird",
+      ariaLabel: "Demo clip placeholder, portrait 9:19, coming soon",
     },
-    // Temporary AirPlay mockups from the approved retro design. Bird's real screenshots replace them later.
+    // Temporary mockups; real screenshots replace them later.
     shots: [
       {
         media: {
@@ -149,7 +149,7 @@ export const projects: readonly Project[] = [
       },
     ],
     shotsCaption: {
-      text: "Mockups of the current build. Final screenshots coming from Bird.",
+      text: "Mockup preview. Real screenshots coming soon.",
       status: "PLACEHOLDER",
     },
   },

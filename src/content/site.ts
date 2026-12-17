@@ -1,6 +1,6 @@
 /**
  * Site-wide copy. Status tags follow the design spec (spec.md §3, §13):
- * DRAFT = copy Bird or Irving can replace; PLACEHOLDER = waiting on an asset.
+ * DRAFT = copy that can still change; PLACEHOLDER = waiting on an asset.
  */
 export const site = {
   name: "irvbuilds",
@@ -8,16 +8,16 @@ export const site = {
   /** Top-left call to action, replacing the old "irvbuilds" wordmark. */
   headerCta: {
     label: "Try Grok Bot",
-    // Placeholder link. Irving can swap href for his referral link later.
+    // Placeholder link; swap href for the referral link when ready.
     href: "https://grok.com",
   },
-  /** Hero h1, confirmed by Irving Dec 16. */
+  /** Hero heading. */
   heroTitle: "Irv Builds",
   heroLede: { text: "Learning with Grok Bot. Building with Grok Build.", status: "DRAFT" },
   projectsLabel: "Projects",
-  /** Footer name and page title use Irving's first name only (approved). */
+  /** Footer name and page title. */
   footerName: "Irving",
-  /** DRAFT meta copy from spec.md §13. */
+  /** DRAFT meta copy. */
   title: { text: "Irving · Indie Apple and AI builder", status: "DRAFT" },
   description: {
     text: "Irving is an indie Apple and AI builder who builds with Grok. Projects: NeonStuntArena and AirPlayReceiver.",
