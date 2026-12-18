@@ -38,7 +38,7 @@ export const projects: readonly Project[] = [
     eyebrow: "01 · iOS game",
     name: "ThrustRun",
     description: {
-      text: "ThrustRun is an iOS hyperspeed 3D runner built in Swift, SwiftUI, and RealityKit by Irv Builds. Drive a custom roadster down a three-lane track: swipe left or right for sideways thruster dashes, swipe up to backflip over low barriers, hold the bottom of the screen to fire four cold-gas rear boost jets, and fly through rings to add time and refill your thruster meter.",
+      text: "ThrustRun is an iOS hyperspeed 3D runner built in Swift, SwiftUI, and RealityKit by Irv Builds. Drive a custom roadster down a three-lane Sunset Skyway suspension bridge flanked by towering coastal canyon cliffs and glowing arches, through a six-phase time-of-day cycle from sunset through night, dawn, and day, with a reactive synthwave soundtrack and sound effects. Swipe left or right for sideways thruster dashes, swipe up to backflip over low barriers, hold the bottom of the screen to fire four cold-gas rear boost jets, and fly through rings to add time and refill your thruster meter.",
       status: "FINAL",
     },
     orientation: "portrait",
@@ -47,7 +47,7 @@ export const projects: readonly Project[] = [
       src: "/thrustrun/clip-web.mp4",
       poster: "/thrustrun/poster.webp",
       label:
-        "ThrustRun gameplay: the white roadster drives down the three-lane track through magenta gates, dashes between lanes, boosts with cold-gas vapor plumes, and backflips over low barriers.",
+        "ThrustRun gameplay: the white roadster drives across the Sunset Skyway suspension bridge between coastal canyon cliffs, passes under glowing arches, boosts with cold-gas vapor plumes, and backflips over low barriers.",
       width: 1206,
       height: 2622,
     },
@@ -56,7 +56,7 @@ export const projects: readonly Project[] = [
         media: {
           kind: "image",
           src: "/thrustrun/shot-1.webp",
-          alt: "ThrustRun gameplay: the white roadster boosts down the three-lane track with four cold-gas vapor plumes behind it, speed 376 km/h, with magenta gates ahead.",
+          alt: "Sunset on the Sunset Skyway: the white roadster boosts at 558 km/h with cold-gas vapor plumes behind it, heading toward glowing suspension arches between coastal canyon cliffs under a pink-orange sky, distance 2,607 m.",
           width: 1206,
           height: 2622,
         },
@@ -65,7 +65,7 @@ export const projects: readonly Project[] = [
         media: {
           kind: "image",
           src: "/thrustrun/shot-2.webp",
-          alt: "The roadster from behind with four vapor plumes from its rear boost nozzles, approaching a large magenta gate, speed 271 km/h.",
+          alt: "Dusk: the roadster at 561 km/h with red taillights glowing, driving toward suspension arches lit in pink and red, with the cliffs turning purple under a deep violet sky, distance 9,630 m.",
           width: 1206,
           height: 2622,
         },
@@ -74,7 +74,7 @@ export const projects: readonly Project[] = [
         media: {
           kind: "image",
           src: "/thrustrun/shot-3.webp",
-          alt: "The roadster upside down in mid-air during a backflip above the track, with low barriers marked on the lanes.",
+          alt: "Night, tier 2: the roadster at 432 km/h with bright headlights lighting the bridge deck and red taillights glowing, passing under white-lit suspension arches, with cyan-lit rails and stars in the dark sky, distance 17,135 m.",
           width: 1206,
           height: 2622,
         },
@@ -83,7 +83,7 @@ export const projects: readonly Project[] = [
         media: {
           kind: "image",
           src: "/thrustrun/shot-4.webp",
-          alt: "ThrustRun start screen: the title, the controls list (swipe to dash, swipe up to flip, hold to boost, rings, crashes), and a blue Start button above the roadster.",
+          alt: "Dawn, tier 3: seen from behind, the roadster at 483 km/h with red taillights glowing under a tall suspension arch, heading toward pink-lit arches between the cliffs under a purple-to-pink sky, distance 24,612 m.",
           width: 1206,
           height: 2622,
         },
@@ -92,7 +92,16 @@ export const projects: readonly Project[] = [
         media: {
           kind: "image",
           src: "/thrustrun/shot-5.webp",
-          alt: "The roadster driving toward magenta gates with the thruster meter partly filled at 45, time 65.0 and distance 1,364 m.",
+          alt: "Sunrise: the roadster at 884 km/h with vapor plumes behind it, approaching a ring and a low-barrier sign, with low sunlight glaring across the bridge deck and peach-colored cliffs and arches ahead, distance 32,756 m.",
+          width: 1206,
+          height: 2622,
+        },
+      },
+      {
+        media: {
+          kind: "image",
+          src: "/thrustrun/shot-6.webp",
+          alt: "Day, speed tier 5 at 40 km: the roadster at 740 km/h with vapor plumes behind it on the sunlit bridge, passing between pale canyon cliffs and arches under a clear blue sky with the sun overhead, distance 40,305 m.",
           width: 1206,
           height: 2622,
         },

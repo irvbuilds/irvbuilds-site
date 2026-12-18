@@ -45,8 +45,8 @@ Put files in `public/` and refer to them by path without `public` (for example `
 | NeonStuntArena clip | `public/neonstuntarena/clip-web.mp4` + `poster.webp` | 1280x768, 6.7 MB, H.264 MP4, no audio | 2560/1534 (landscape screen) |
 | NeonStuntArena screenshots (5) | `public/neonstuntarena/shot-*.webp` | 1600x1000 | 16:10 |
 | AirPlayReceiver screenshots (3 mockups) | `public/mockups/*.png` | 804x1748 | 402/874 |
-| ThrustRun clip | `public/thrustrun/clip-web.mp4` + `poster.webp` | 1206x2622, 6.1 MB, H.264 MP4, no audio | 402/874 (portrait screen) |
-| ThrustRun screenshots (5) | `public/thrustrun/shot-*.webp` | 1206x2622 | 402/874 (portrait) |
+| ThrustRun clip | `public/thrustrun/clip-web.mp4` + `poster.webp` | 1206x2622, 8.0 MB, H.264 MP4, no audio | 402/874 (portrait screen) |
+| ThrustRun screenshots (6, sunset to day) | `public/thrustrun/shot-*.webp` | 1206x2622 | 402/874 (portrait) |
 | Share image | `public/og.png` | 1200x630 | ~1.9:1 |
 | Icons | `src/app/favicon.ico`, `src/app/icon.svg`, `src/app/apple-icon.png` | 16/32, scalable, 180x180 | square |
 

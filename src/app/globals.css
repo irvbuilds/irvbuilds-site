@@ -167,7 +167,7 @@ body::after{
   .shots-row{justify-content:center;gap:24px}
   .shots-caption{text-align:center}
   .shots-portrait .shot{width:200px}
-  /* Five portrait shots: wrap instead of overflowing on narrower tablets */
+  /* Portrait shots wrap instead of overflowing on narrower tablets */
   .shots-portrait .shots-row{flex-wrap:wrap}
   .shots-landscape .shots-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}
   .shots-landscape .shot{width:auto;grid-column:span 2}
@@ -185,10 +185,20 @@ body::after{
   .shots-portrait .shot{width:220px}
 }
 
-/* Wide desktop: all five portrait shots fit on one row */
+/* Wide desktop: portrait shots fit on one row */
 @media (min-width:1280px){
   .shots-portrait .shots-row{flex-wrap:nowrap}
   .shots-portrait .shot{width:200px}
+}
+
+/* Six portrait shots (ThrustRun time-of-day): centered 3+3 grid from tablet up.
+   Six 200px shots need 1320px, wider than the 1120px content column. */
+@media (min-width:768px){
+  .shots-portrait .shots-row:has(> :nth-child(6)){
+    display:grid;
+    grid-template-columns:repeat(3,200px);
+    justify-content:center;
+  }
 }
 
 @media (prefers-reduced-motion: reduce){
